@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+    Fastball       0.61      0.79      0.68      6070
+    Breaking       0.50      0.42      0.46      4002
+    Offspeed       0.53      0.04      0.07      1307
+
+    accuracy                           0.57     11379
+   macro avg       0.55      0.42      0.41     11379
+weighted avg       0.56      0.57      0.53     11379

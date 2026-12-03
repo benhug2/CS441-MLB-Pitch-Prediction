@@ -1,0 +1,5 @@
+,accuracy,macro_f1,log_loss
+XGBoost,0.5471,0.4099,0.8842
+PitcherCountFrequency,0.5657,0.4092,0.8849
+RandomForest,0.5729,0.4056,0.8573
+LogisticRegression,0.5618,0.382,0.9188

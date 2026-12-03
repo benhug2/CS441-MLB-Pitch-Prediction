@@ -1,0 +1,32 @@
+{
+  "metric": "validation_macro_f1",
+  "features": [
+    "balls",
+    "strikes",
+    "outs_when_up",
+    "inning",
+    "on_1b_flag",
+    "on_2b_flag",
+    "on_3b_flag",
+    "pitch_number",
+    "pitcher",
+    "stand",
+    "p_throws",
+    "inning_topbot",
+    "prev_pitch_category"
+  ],
+  "parameters": {
+    "n_estimators": 250,
+    "max_depth": 5,
+    "learning_rate": 0.07,
+    "subsample": 0.8,
+    "colsample_bytree": 0.9
+  },
+  "class_weight_strength": 0.5,
+  "validation_metrics": {
+    "accuracy": 0.5380086123560945,
+    "macro_f1": 0.4809987976747565,
+    "log_loss": 0.8839060664176941
+  },
+  "note": "Validation-selected configuration; not evaluated on the locked test data."
+}

@@ -1,0 +1,58 @@
+{
+  "seed": 441,
+  "selection": "Fixed seed uniform sample of distinct qualifying games from Aug-Sep 2026 STL filtered raw game records",
+  "min_test_pitches": 100,
+  "game_ids": [
+    823004,
+    823007,
+    823008,
+    823172,
+    823174,
+    823175,
+    823516,
+    823908,
+    824311,
+    824474,
+    824643,
+    824644
+  ],
+  "game_dates": {
+    "823004": "2026-09-16",
+    "823007": "2026-09-15",
+    "823008": "2026-09-13",
+    "823172": "2026-09-09",
+    "823174": "2026-09-08",
+    "823175": "2026-09-07",
+    "823516": "2026-08-05",
+    "823908": "2026-09-01",
+    "824311": "2026-09-04",
+    "824474": "2026-08-20",
+    "824643": "2026-08-14",
+    "824644": "2026-08-15"
+  },
+  "train_end": "2025-12-31",
+  "validation_period": "2026-04-01 through 2026-06-30",
+  "test_period": "2026-08-01 through 2026-09-30",
+  "pitch_mapping": {
+    "FF": "Fastball",
+    "FT": "Fastball",
+    "SI": "Fastball",
+    "FC": "Fastball",
+    "SL": "Breaking",
+    "ST": "Breaking",
+    "SV": "Breaking",
+    "CU": "Breaking",
+    "KC": "Breaking",
+    "CS": "Breaking",
+    "CH": "Offspeed",
+    "FS": "Offspeed",
+    "FO": "Offspeed",
+    "SC": "Offspeed"
+  },
+  "discarded_unmapped": {
+    "EP": 29,
+    "PO": 12,
+    "FA": 5
+  },
+  "n_test_pitches": 1881
+}
