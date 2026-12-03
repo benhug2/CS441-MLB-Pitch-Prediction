@@ -76,7 +76,7 @@ The notebook provides an interactive interface where users can select a pitcher,
 
 ## Reproducing Experiments
 
-The scripts are organized in numerical order. The final test evaluation has already been completed and should not be used for additional tuning.
+The final test evaluation has already been completed and should not be used for additional tuning.
 
 The historical validation experiments and their output files are provided in `results/`.
 
